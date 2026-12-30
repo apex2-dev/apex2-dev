@@ -60,7 +60,8 @@ It is run by a professional developer and trader based in Bangladesh. Trading ta
 
 ## Contact
 
-Follow or message APEX2DEV on Telegram: [t.me/Apex2dev](https://t.me/Apex2dev)
+- **Support email:** [apex2devsupport@gmail.com](mailto:apex2devsupport@gmail.com)
+- **Telegram:** [t.me/Apex2dev](https://t.me/Apex2dev)
 
 ---
 
