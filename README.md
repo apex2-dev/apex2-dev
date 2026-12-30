@@ -1,12 +1,12 @@
-![APEX2DEV: Android apps, websites and cloud services](apex2dev-banner.png)
+![Apex2dev: Android apps, websites and cloud services](apex2dev-banner.png)
 
 <p>
-  <a href="https://t.me/Apex2dev"><img alt="Join APEX2DEV on Telegram" src="https://img.shields.io/badge/Telegram-Apex2dev-7A14FF?style=for-the-badge&logo=telegram&logoColor=white&labelColor=16101F"></a>
+  <a href="https://t.me/Apex2dev"><img alt="Join Apex2dev on Telegram" src="https://img.shields.io/badge/Telegram-Apex2dev-7A14FF?style=for-the-badge&logo=telegram&logoColor=white&labelColor=16101F"></a>
 </p>
 
 ## About
 
-**APEX2DEV** designs and builds Android apps, from the first screen to the finished release, along with the websites and cloud services behind them.
+**Apex2dev** designs and builds Android apps, from the first screen to the finished release, along with the websites and cloud services behind them.
 
 It is run by a professional developer and trader based in Bangladesh. Trading taught discipline, risk control and attention to detail, and the same habits go into the code.
 
@@ -65,4 +65,4 @@ It is run by a professional developer and trader based in Bangladesh. Trading ta
 
 ---
 
-<p align="center"><b>APEX2DEV</b><br>Design. Build. Ship.</p>
+<p align="center"><b>Apex2dev</b><br>Design. Build. Ship.</p>
