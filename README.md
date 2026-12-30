@@ -1,4 +1,4 @@
-![APEX2DEV: Android apps, websites and cloud services](banner.png)
+![APEX2DEV: Android apps, websites and cloud services](apex2dev-banner.png)
 
 <p>
   <a href="https://t.me/Apex2dev"><img alt="Join APEX2DEV on Telegram" src="https://img.shields.io/badge/Telegram-Apex2dev-7A14FF?style=for-the-badge&logo=telegram&logoColor=white&labelColor=16101F"></a>
@@ -12,11 +12,9 @@ It is run by a professional developer and trader based in Bangladesh. Trading ta
 
 ## What we build
 
-| | |
-|---|---|
-| **Android apps** | Native Kotlin and Jetpack Compose apps with custom interfaces and smooth motion |
-| **Websites** | Fast, responsive pages for products and brands |
-| **Cloud services** | Backends, sign-in, data sync and automation |
+- **Android apps:** Native Kotlin and Jetpack Compose apps with custom interfaces and smooth motion
+- **Websites:** Fast, responsive pages for products and brands
+- **Cloud services:** Backends, sign-in, data sync and automation
 
 ## How we work
 
